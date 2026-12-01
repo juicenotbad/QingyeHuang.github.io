@@ -9,7 +9,7 @@ layout: simple
 
 **Yunlu Yin**, Associate Professor of Marketing, School of Management, Fudan University
 
-**Huiren Wang**, Deputy Chief Physician, Zhongshan Hospital, Fudan University
+**Huiren Wang**, Associate Chief Physician in Orthopedics, Zhongshan Hospital, Fudan University
 
 ## Advisors
 **Erle Robertson**, Professor of Microbiology and Otorhinolaryngology, University of Pennsylvania
