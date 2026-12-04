@@ -15,6 +15,10 @@ None
 2ME Selectively Inhibits KSHV-Infected Cancer Cell Growth via Disrupting IRSp53-Mediated Cytoskeleton and Viral Latency.
 (2027).
 ***?***>
+<!Wang, X., Shao, Y., Hu, G., Wang, Y., Dong, Z., Liu, L., Xie, Y., **Huang, Q.**, Zhu, C., Wang, Y., & Cai, Q.
+ViralContext identifies ORF3a-TRIM28 axis as SARS-CoV-2 SUMOylation target for regulating IFN-β.
+(2027).
+***?***>
 <!Dong, Z.†, Zhang, Y.†, **Huang, Q.†**, Hu, G., Xie, Y., Liu, L., Ge, X., Wang, X., Zhu, C., Jia, Y., Wang, Y., Robertson, E., Zhang, D., Wei, F., & Cai., Q.
 (2026). 
 TRIML2 Potentiates DDX41-Mediated STING Activation by Antagonizing TRIM25-Dependent ISGylation.
